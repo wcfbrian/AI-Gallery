@@ -13,28 +13,16 @@
 
 <p align="center">
   <a href="https://github.com/wcfbrian"><strong>GitHub</strong></a> ·
-  <a href="#projects"><strong>Projects</strong></a> ·
-  <a href="#customize-this-gallery"><strong>Customize</strong></a>
+  <a href="#projects"><strong>Projects</strong></a>
 </p>
 
 ## Projects
 
-The rows below are **examples**, not published projects. Replace them with your own repositories and demos.
-
 | No. | Project | Domain | Repository | Live | End-to-end |
 | :--: | ------- | ------ | :--------: | :--: | :--------: |
-| 01 | **AI Assistant**<br><sub>A placeholder for an assistant or agent project.</sub><br><sub><code>Python</code> · <code>LLM</code></sub> | **Agentic AI**<br><sub>Assistant</sub> | Add link | — | — |
-| 02 | **Data Explorer**<br><sub>A placeholder for a dashboard or analytics project.</sub><br><sub><code>Python</code> · <code>SQL</code></sub> | **Data Analytics**<br><sub>Visualization</sub> | Add link | — | — |
-| 03 | **Image Classifier**<br><sub>A placeholder for a computer vision project.</sub><br><sub><code>Python</code> · <code>PyTorch</code></sub> | **Machine Learning**<br><sub>Computer Vision</sub> | Add link | — | — |
-
-## Customize this gallery
-
-1. Replace each example row with a project name, description, technology tags, and domain.
-2. Replace `Add link` with `[Repository](https://github.com/your-username/your-repository)`, using your actual repository URL.
-3. Add a `[Demo](https://your-demo-url)` link where available and mark end-to-end projects with `✓`.
-4. Update the introduction, profile links, and [banner](assets/gallery-header.svg) to make the gallery your own.
-
-The table above is the gallery. GitHub renders it directly from this README without a website, build step, or deployment.
+| 01 | **lawRAG**<br><sub>Bilingual legal citation retrieval with a modular inference and fine-tuning pipeline.</sub><br><sub><code>Python</code> · <code>LangGraph</code> · <code>FAISS</code></sub> | **Agentic AI**<br><sub>Legal Information Retrieval</sub> | [![Repo](https://img.shields.io/badge/Repo-596A82?style=flat&logo=github&logoColor=white)](https://github.com/wcfbrian/lawRAG) | — | ✓ |
+| 02 | **Multimodal RAG**<br><sub>Grounded multimodal question answering over text and image document content.</sub><br><sub><code>Python</code> · <code>FastAPI</code> · <code>Streamlit</code></sub> | **Agentic AI**<br><sub>Multimodal Retrieval</sub> | [![Repo](https://img.shields.io/badge/Repo-596A82?style=flat&logo=github&logoColor=white)](https://github.com/wcfbrian/Multimodal_RAG) | — | ✓ |
+| 03 | **Interview-Me Assistant**<br><sub>Evidence-grounded interview responses from approved resume and project records.</sub><br><sub><code>Python</code> · <code>Next.js</code> · <code>FastAPI</code></sub> | **Agentic AI**<br><sub>Interview Assistant</sub> | [![Repo](https://img.shields.io/badge/Repo-596A82?style=flat&logo=github&logoColor=white)](https://github.com/wcfbrian/Interview-Me-Assistant) | — | ✓ |
 
 ---
 
