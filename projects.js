@@ -1,4 +1,4 @@
-window.GALLERY_PROJECTS = [
+const GALLERY_PROJECTS = [
   {
     name: "GitPulse",
     description: "Long-term traffic history, follower tracking and repository insights",
@@ -58,3 +58,145 @@ window.GALLERY_PROJECTS = [
     endToEnd: true
   }
 ];
+
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+function matchesSearch(project, query) {
+  const haystack = [
+    project.name,
+    project.description,
+    project.domain,
+    project.detail,
+    ...(project.technologies || [])
+  ].join(" ").toLowerCase();
+
+  return haystack.includes(String(query || "").trim().toLowerCase());
+}
+
+function matchesFilters(project, domain) {
+  return domain === "All" || project.domain === domain;
+}
+
+function liveLinkMarkup(project) {
+  if (!project.live) {
+    return "";
+  }
+
+  return `<a class="project-link live" href="${escapeHtml(project.live)}" target="_blank" rel="noreferrer">Live Demo</a>`;
+}
+
+function emptyStateMessage(count) {
+  return count === 0 ? "No projects match your search." : "";
+}
+
+function domainColorClass(domain) {
+  const colors = {
+    "Data Analytics": "domain-green",
+    "Deep Learning": "domain-pink",
+    "Generative AI": "domain-violet",
+    "Agentic AI": "domain-violet",
+    "Machine Learning": "domain-blue"
+  };
+  return colors[domain] || "";
+}
+
+function renderProjects(projects, domain, query) {
+  const tableBody = document.querySelector("#project-table-body");
+  const count = document.querySelector("#project-count");
+  const emptyState = document.querySelector("#empty-state");
+  const filtered = projects.filter(
+    (project) =>
+      matchesFilters(project, domain) &&
+      matchesSearch(project, query)
+  );
+
+  tableBody.innerHTML = filtered.map((project, index) => {
+    const repository = escapeHtml(project.repository);
+    const technologies = (project.technologies || [])
+      .map((technology) => `<span class="tech-tag">${escapeHtml(technology)}</span>`)
+      .join("");
+
+    return `
+      <tr>
+        <td>${String(index + 1).padStart(2, "0")}</td>
+        <td>
+          <span class="project-name ${domainColorClass(project.domain)}">${escapeHtml(project.name)}</span>
+          <span class="project-description">${escapeHtml(project.description)}</span>
+          <span class="tech-list">${technologies}</span>
+        </td>
+        <td>
+          <span class="domain-name">${escapeHtml(project.domain)}</span>
+          <span class="domain-detail">${escapeHtml(project.detail)}</span>
+        </td>
+        <td><a class="project-link" href="${repository}" target="_blank" rel="noreferrer">Repository</a></td>
+        <td>${liveLinkMarkup(project)}</td>
+        <td class="e2e">${project.endToEnd ? "✓" : ""}</td>
+      </tr>
+    `;
+  }).join("");
+
+  count.textContent = `${filtered.length} ${filtered.length === 1 ? "project" : "projects"}`;
+  emptyState.textContent = emptyStateMessage(filtered.length);
+  emptyState.hidden = filtered.length !== 0;
+}
+
+function initializeGallery() {
+  const search = document.querySelector("#project-search");
+  const filterContainer = document.querySelector("#domain-filters");
+  const domains = ["All", ...new Set(GALLERY_PROJECTS.map((project) => project.domain))];
+  let activeDomain = "All";
+
+  filterContainer.innerHTML = domains.map((domain) => `
+    <button
+      class="domain-filter${domain === "All" ? " active" : ""}"
+      type="button"
+      data-domain="${escapeHtml(domain)}"
+      aria-pressed="${domain === "All"}"
+    >${escapeHtml(domain)}</button>
+  `).join("");
+
+  const rerender = () => renderProjects(GALLERY_PROJECTS, activeDomain, search.value);
+
+  filterContainer.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-domain]");
+    if (!button) {
+      return;
+    }
+
+    activeDomain = button.dataset.domain;
+    filterContainer.querySelectorAll(".domain-filter").forEach((filter) => {
+      const active = filter === button;
+      filter.classList.toggle("active", active);
+      filter.setAttribute("aria-pressed", String(active));
+    });
+    rerender();
+  });
+
+  search.addEventListener("input", rerender);
+  rerender();
+}
+
+const GalleryUtils = {
+  matchesSearch,
+  matchesFilters,
+  liveLinkMarkup,
+  emptyStateMessage,
+  renderProjects
+};
+
+if (typeof window !== "undefined" && typeof document !== "undefined") {
+  window.GALLERY_PROJECTS = GALLERY_PROJECTS;
+  window.GalleryUtils = GalleryUtils;
+  document.addEventListener("DOMContentLoaded", initializeGallery);
+}
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = GalleryUtils;
+}
