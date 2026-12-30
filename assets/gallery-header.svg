@@ -1,67 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
-  <title id="title">Project Gallery</title>
-  <desc id="description">Selected intelligent systems and creative builds</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title description">
+  <title id="title">AI Gallery</title>
+  <desc id="description">A collection of ideas, experiments, and builds</desc>
   <defs>
-    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
-      <stop offset="0" stop-color="#090F1F"/>
-      <stop offset=".48" stop-color="#111936"/>
-      <stop offset="1" stop-color="#24134A"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081a33"/>
+      <stop offset=".58" stop-color="#0d2b52"/>
+      <stop offset="1" stop-color="#123b70"/>
     </linearGradient>
-    <radialGradient id="violetGlow" cx=".78" cy=".45" r=".55">
-      <stop offset="0" stop-color="#A78BFA" stop-opacity=".5"/>
-      <stop offset=".4" stop-color="#7C3AED" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="blueGlow" cx=".08" cy=".9" r=".48">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="aurora" x1=".1" x2=".9" y1=".2" y2=".8">
-      <stop offset="0" stop-color="#60A5FA" stop-opacity=".82"/>
-      <stop offset=".48" stop-color="#C4B5FD" stop-opacity=".78"/>
-      <stop offset="1" stop-color="#F0ABFC" stop-opacity=".72"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#80e5e3"/>
+      <stop offset=".52" stop-color="#a8a0ff"/>
+      <stop offset="1" stop-color="#f0a8e8"/>
     </linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#E0E7FF" stroke-opacity=".055" stroke-width="1"/>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38365e"/>
+      <stop offset="1" stop-color="#1b203a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#67e8f9" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#d7d4ff" stroke-opacity=".055"/>
     </pattern>
-    <filter id="blur">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="270" rx="18"/>
+    </clipPath>
   </defs>
-  <rect width="1200" height="300" rx="20" fill="url(#background)"/>
-  <rect width="1200" height="300" rx="20" fill="url(#grid)"/>
-  <rect width="1200" height="300" rx="20" fill="url(#violetGlow)"/>
-  <rect width="1200" height="300" rx="20" fill="url(#blueGlow)"/>
 
-  <path d="M780 -40C854 56 819 150 918 190C1017 230 1092 158 1240 72"
-        fill="none" stroke="url(#aurora)" stroke-width="52" stroke-linecap="round" opacity=".11" filter="url(#blur)"/>
-  <path d="M775 -24C855 66 827 144 918 180C1016 219 1096 154 1240 84"
-        fill="none" stroke="url(#aurora)" stroke-width="3" stroke-linecap="round" opacity=".68"/>
-  <path d="M815 -18C890 74 856 154 946 186C1034 218 1122 184 1240 112"
-        fill="none" stroke="#F5D0FE" stroke-width="1" stroke-linecap="round" opacity=".28"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="270" fill="url(#background)"/>
+    <rect width="1200" height="270" fill="url(#grid)"/>
+    <circle cx="974" cy="106" r="235" fill="url(#glow)"/>
+    <path d="M685 270C837 149 1012 328 1228 92M737 289C900 184 1045 304 1235 145" fill="none" stroke="#b3a5ff" stroke-opacity=".16"/>
+    <circle cx="998" cy="135" r="118" fill="none" stroke="#c6b8ff" stroke-opacity=".14"/>
+    <circle cx="998" cy="135" r="150" fill="none" stroke="#c6b8ff" stroke-opacity=".08"/>
 
-  <g opacity=".72">
-    <circle cx="968" cy="78" r="3" fill="#E9D5FF"/>
-    <circle cx="1018" cy="118" r="2" fill="#BAE6FD"/>
-    <circle cx="1092" cy="62" r="2.5" fill="#DDD6FE"/>
-    <circle cx="1128" cy="174" r="3" fill="#F5D0FE"/>
-    <circle cx="894" cy="142" r="2" fill="#A5F3FC"/>
-  </g>
+    <rect x="60" y="46" width="32" height="2" rx="1" fill="url(#accent)"/>
+    <text x="104" y="52" fill="#bcb5ef" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3.2">IDEAS INTO PRACTICE</text>
+    <text x="58" y="132" fill="#f7f7ff" font-family="Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5">AI Gallery</text>
+    <rect x="60" y="151" width="74" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="60" y="192" fill="#c6cbe0" font-family="Arial, sans-serif" font-size="20">A collection of ideas, experiments, and builds.</text>
+    <text x="60" y="233" fill="#8992ae" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">EXPLORE · EXPERIMENT · CREATE</text>
 
-  <g transform="translate(950 92)">
-    <circle r="56" fill="none" stroke="#C4B5FD" stroke-opacity=".22"/>
-    <circle r="77" fill="none" stroke="#C4B5FD" stroke-opacity=".12"/>
-    <circle r="96" fill="none" stroke="#C4B5FD" stroke-opacity=".06"/>
-    <circle cx="0" cy="-56" r="5" fill="#DDD6FE"/>
-  </g>
-
-  <text x="64" y="76" fill="#A5B4FC" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4">PORTFOLIO / 2026</text>
-  <text x="64" y="157" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="61" font-weight="800" letter-spacing="-2">Project Gallery</text>
-  <text x="67" y="204" fill="#C7D2FE" font-family="Arial, sans-serif" font-size="21">Three systems. Retrieval, reasoning, and useful outcomes.</text>
-
-  <g transform="translate(64 228)">
-    <rect width="118" height="30" rx="15" fill="#FFFFFF" fill-opacity=".07" stroke="#A5B4FC" stroke-opacity=".22"/>
-    <circle cx="18" cy="15" r="4" fill="#34D399"/>
-    <text x="30" y="20" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">OPEN SOURCE</text>
+    <g transform="translate(812 46) rotate(-8 105 85)">
+      <rect x="0" y="0" width="210" height="170" rx="16" fill="#242743" stroke="#b4a7ef" stroke-opacity=".22"/>
+      <rect x="16" y="18" width="178" height="92" rx="9" fill="#151d36"/>
+      <path d="M30 90L72 55L102 78L141 40L180 89" fill="none" stroke="#78d8d8" stroke-opacity=".55" stroke-width="2"/>
+      <circle cx="141" cy="40" r="4" fill="#9ce8e4"/>
+      <rect x="18" y="128" width="82" height="5" rx="2.5" fill="#b7c1e6" fill-opacity=".4"/>
+      <rect x="18" y="141" width="130" height="4" rx="2" fill="#b7c1e6" fill-opacity=".16"/>
+    </g>
+    <g transform="translate(894 57) rotate(7 105 85)">
+      <rect x="0" y="0" width="210" height="170" rx="16" fill="url(#card)" stroke="#d6c6ff" stroke-opacity=".4"/>
+      <rect x="16" y="17" width="178" height="96" rx="9" fill="#161c35"/>
+      <circle cx="105" cy="65" r="30" fill="none" stroke="#a99bfa" stroke-opacity=".42"/>
+      <circle cx="105" cy="65" r="19" fill="none" stroke="#8be2e2" stroke-opacity=".65"/>
+      <path d="M67 68L90 49L110 70L137 47M110 70L140 85" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <circle cx="90" cy="49" r="3" fill="#8de3e1"/>
+      <circle cx="110" cy="70" r="4" fill="#b4a5ff"/>
+      <circle cx="137" cy="47" r="3" fill="#eaa8e8"/>
+      <circle cx="140" cy="85" r="3" fill="#eaa8e8"/>
+      <rect x="18" y="129" width="75" height="5" rx="2.5" fill="#e4e6ff" fill-opacity=".6"/>
+      <rect x="18" y="142" width="122" height="4" rx="2" fill="#c4c9e8" fill-opacity=".25"/>
+      <circle cx="181" cy="139" r="12" fill="#b2a3ff" fill-opacity=".16"/>
+      <path d="M177 139h8m-3-3 3 3-3 3" fill="none" stroke="#d6caff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M789 78h12M795 72v12M1118 197h10M1123 192v10" stroke="#a4e5e5" stroke-opacity=".7" stroke-linecap="round"/>
+    <circle cx="1104" cy="47" r="3" fill="#d0bcff"/>
+    <circle cx="795" cy="203" r="2" fill="#8de3e1"/>
+    <rect x=".5" y=".5" width="1199" height="269" rx="17.5" fill="none" stroke="#ded7ff" stroke-opacity=".16"/>
   </g>
 </svg>
