@@ -1,37 +1,41 @@
-# Project Gallery
+<p align="center">
+  <img src="assets/gallery-header.svg" alt="Project Gallery — a collection of ideas, experiments, and builds" width="100%">
+</p>
 
-A static, responsive GitHub project gallery inspired by the README-style
-AI Project Gallery.
+<p align="center">
+  A place to share projects, experiments, and the tools behind them.
+</p>
 
-## Preview locally
+<p align="center">
+  <a href="https://github.com/wcfbrian"><img src="https://img.shields.io/github/followers/wcfbrian?style=flat&amp;label=Follow%20on%20GitHub" alt="Follow on GitHub"></a>
+  <a href="https://github.com/wcfbrian/ai-builds/stargazers"><img src="https://img.shields.io/github/stars/wcfbrian/ai-builds?style=flat&amp;label=Stars" alt="Repository stars"></a>
+</p>
 
-From the repository root, run:
+<p align="center">
+  <a href="https://github.com/wcfbrian"><strong>GitHub</strong></a> ·
+  <a href="#projects"><strong>Projects</strong></a> ·
+  <a href="#customize-this-gallery"><strong>Customize</strong></a>
+</p>
 
-```bash
-python3 -m http.server 4173
-```
+## Projects
 
-Open `http://localhost:4173`.
+The rows below are **examples**, not published projects. Replace them with your own repositories and demos.
 
-## Customize the gallery
+| No. | Project | Domain | Repository | Live | End-to-end |
+| :--: | ------- | ------ | :--------: | :--: | :--------: |
+| 01 | **AI Assistant**<br><sub>A placeholder for an assistant or agent project.</sub><br><sub><code>Python</code> · <code>LLM</code></sub> | **Agentic AI**<br><sub>Assistant</sub> | Add link | — | — |
+| 02 | **Data Explorer**<br><sub>A placeholder for a dashboard or analytics project.</sub><br><sub><code>Python</code> · <code>SQL</code></sub> | **Data Analytics**<br><sub>Visualization</sub> | Add link | — | — |
+| 03 | **Image Classifier**<br><sub>A placeholder for a computer vision project.</sub><br><sub><code>Python</code> · <code>PyTorch</code></sub> | **Machine Learning**<br><sub>Computer Vision</sub> | Add link | — | — |
 
-Edit the project entries in `projects.js`. Each entry supports:
+## Customize this gallery
 
-- `name`: Project title
-- `description`: One-line summary
-- `domain`: Category shown in the domain column
-- `detail`: Short subtitle for the domain
-- `technologies`: Array of technology tags
-- `repository`: GitHub repository URL
-- `live`: Optional live-demo or package URL
-- `endToEnd`: Whether to show a completed end-to-end indicator
+1. Replace each example row with a project name, description, technology tags, and domain.
+2. Replace `Add link` with `[Repository](https://github.com/your-username/your-repository)`, using your actual repository URL.
+3. Add a `[Demo](https://your-demo-url)` link where available and mark end-to-end projects with `✓`.
+4. Update the introduction, profile links, and [banner](assets/gallery-header.svg) to make the gallery your own.
 
-Update the title and profile links in `index.html`.
+The table above is the gallery. GitHub renders it directly from this README without a website, build step, or deployment.
 
-## Publish with GitHub Pages
+---
 
-1. Push this repository to GitHub.
-2. Open **Settings > Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose the branch containing the site and set the folder to **/(root)**.
-5. Save. Your gallery will be available at the Pages URL shown on the settings page.
+Gallery format inspired by [KalyanM45/AI-Project-Gallery](https://github.com/KalyanM45/AI-Project-Gallery).
