@@ -38,3 +38,8 @@ test("empty searches produce an explanatory message", () => {
   assert.equal(emptyStateMessage(0), "No projects match your search.");
   assert.equal(emptyStateMessage(1), "");
 });
+
+test("malformed project entries do not break filtering", () => {
+  assert.equal(matchesSearch(null, "travel"), false);
+  assert.equal(matchesFilters(null, "All"), false);
+});

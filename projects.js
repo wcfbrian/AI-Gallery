@@ -69,6 +69,10 @@ function escapeHtml(value) {
 }
 
 function matchesSearch(project, query) {
+  if (!project || typeof project !== "object") {
+    return false;
+  }
+
   const haystack = [
     project.name,
     project.description,
@@ -81,11 +85,15 @@ function matchesSearch(project, query) {
 }
 
 function matchesFilters(project, domain) {
+  if (!project || typeof project !== "object") {
+    return false;
+  }
+
   return domain === "All" || project.domain === domain;
 }
 
 function liveLinkMarkup(project) {
-  if (!project.live) {
+  if (!project || !project.live) {
     return "";
   }
 
@@ -111,7 +119,7 @@ function renderProjects(projects, domain, query) {
   const tableBody = document.querySelector("#project-table-body");
   const count = document.querySelector("#project-count");
   const emptyState = document.querySelector("#empty-state");
-  const filtered = projects.filter(
+  const filtered = projects.filter(Boolean).filter(
     (project) =>
       matchesFilters(project, domain) &&
       matchesSearch(project, query)
@@ -150,7 +158,7 @@ function renderProjects(projects, domain, query) {
 function initializeGallery() {
   const search = document.querySelector("#project-search");
   const filterContainer = document.querySelector("#domain-filters");
-  const domains = ["All", ...new Set(GALLERY_PROJECTS.map((project) => project.domain))];
+  const domains = ["All", ...new Set(GALLERY_PROJECTS.filter(Boolean).map((project) => project.domain))];
   let activeDomain = "All";
 
   filterContainer.innerHTML = domains.map((domain) => `
