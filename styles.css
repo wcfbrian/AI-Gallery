@@ -178,6 +178,33 @@ h1 {
   color: var(--accent-strong);
 }
 
+.header-badges {
+  display: flex;
+  gap: 14px;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.header-badges a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+}
+
+.header-badges a:hover {
+  color: var(--text);
+}
+
+.badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px rgba(255, 180, 74, 0.55);
+}
+
 .gallery-controls {
   display: grid;
   grid-template-columns: minmax(220px, 1fr) auto;
