@@ -7,14 +7,10 @@
 </p>
 
 <p align="center">
-  <!-- <a href="https://github.com/wcfbrian"><img src="https://img.shields.io/github/followers/wcfbrian?style=flat&amp;label=Follow%20on%20GitHub" alt="Follow on GitHub"></a> -->
-  <!-- <a href="https://github.com/wcfbrian/AI-Gallery/stargazers"><img src="https://img.shields.io/github/stars/wcfbrian/AI-Gallery?style=flat&amp;label=Stars" alt="Repository stars"></a> -->
-</p>
-
-<p align="center">
   <a href="https://github.com/wcfbrian"><strong>GitHub</strong></a> ·
   <a href="#projects"><strong>Projects</strong></a>
 </p>
+
 
 ## Projects
 
@@ -30,3 +26,7 @@
 | 08 | **Poker Recognition and Blackjack**<br><sub>Playing-card detection with blackjack strategy recommendations.</sub><br><sub><code>Python</code> · <code>YOLOv4</code> · <code>Streamlit</code></sub> | **Computer Vision**<br><sub>Card Recognition</sub> | [![Repo](https://img.shields.io/badge/Repo-596A82?style=flat&logo=github&logoColor=white)](https://github.com/wcfbrian/poker_recognize_blackjack) | ✓ |
 | 09 | **Drought Prediction**<br><sub>Drought-level classification using historical weather indicators.</sub><br><sub><code>Python</code> · <code>Random Forest</code> · <code>XGBoost</code></sub> | **Machine Learning**<br><sub>Drought Classification</sub> | [![Repo](https://img.shields.io/badge/Repo-596A82?style=flat&logo=github&logoColor=white)](https://github.com/wcfbrian/predict_drought) | — |
 
+
+## Support
+
+If you enjoy this gallery, please consider giving it a ⭐ on [GitHub](https://github.com/wcfbrian/AI-Gallery).
